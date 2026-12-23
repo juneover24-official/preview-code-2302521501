@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-23T16:25:06+00:00",
+  "updated_at": "2026-12-23T16:25:13+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -172,13 +172,6 @@
       "file_id": "asset_95df21d3d2bf4ffba7a0dee0a30961bc"
     },
     {
-      "name": "日历本01",
-      "file": "日历本01.bdi",
-      "thumb": "日历本01.bdi_py_26_light_thumb.png",
-      "full": "日历本01.bdi_py_26_light_thumb.png",
-      "file_id": "asset_80aab65706bb4ec9ae9971266643d953"
-    },
-    {
       "name": "星星怎么会有烦恼呢",
       "file": "星星怎么会有烦恼呢.bds",
       "thumb": "星星怎么会有烦恼呢.bds_py_26_light_thumb.png",
@@ -191,6 +184,13 @@
       "thumb": "猫咪协奏曲-音效一.bdi_py_26_light_thumb.png",
       "full": "猫咪协奏曲-音效一.bdi_py_26_light_thumb.png",
       "file_id": "asset_94c775afe1f54a078bfc18a0604e3caf"
+    },
+    {
+      "name": "日历本01",
+      "file": "日历本01.bdi",
+      "thumb": "日历本01.bdi_py_26_light_thumb.png",
+      "full": "日历本01.bdi_py_26_light_thumb.png",
+      "file_id": "asset_80aab65706bb4ec9ae9971266643d953"
     }
   ]
 }
