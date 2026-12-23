@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-23T16:24:10+00:00",
+  "updated_at": "2026-12-23T16:24:16+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -135,6 +135,13 @@
       "thumb": "人在做_猫在看.bdi_py_26_light_thumb.png",
       "full": "人在做_猫在看.bdi_py_26_light_thumb.png",
       "file_id": "asset_ec3b3cbaa9364cac93b2152d59db5800"
+    },
+    {
+      "name": "猫咪协奏曲",
+      "file": "猫咪协奏曲-音效二.bdi",
+      "thumb": "猫咪协奏曲-音效二.bdi_py_26_light_thumb.png",
+      "full": "猫咪协奏曲-音效二.bdi_py_26_light_thumb.png",
+      "file_id": "asset_47e44fe821514346a1965d94de9345df"
     }
   ]
 }
