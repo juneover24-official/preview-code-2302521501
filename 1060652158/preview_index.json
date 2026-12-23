@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-23T16:24:31+00:00",
+  "updated_at": "2026-12-23T16:24:36+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -156,6 +156,13 @@
       "thumb": "King_s_Game.bdi_py_26_light_thumb.png",
       "full": "King_s_Game.bdi_py_26_light_thumb.png",
       "file_id": "asset_4de3d112f39f4346a7ff577291195a22"
+    },
+    {
+      "name": "日历本01",
+      "file": "日历本01.bds",
+      "thumb": "日历本01.bds_py_26_light_thumb.png",
+      "full": "日历本01.bds_py_26_light_thumb.png",
+      "file_id": "asset_09bf5a28bd2e464abbc040cae0782ba0"
     }
   ]
 }
