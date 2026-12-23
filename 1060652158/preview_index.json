@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-23T16:23:55+00:00",
+  "updated_at": "2026-12-23T16:24:03+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -121,6 +121,13 @@
       "thumb": "致爱美学02.bdi_py_26_light_thumb.png",
       "full": "致爱美学02.bdi_py_26_light_thumb.png",
       "file_id": "asset_6f4c4a196a6f47529d70720b1367e58b"
+    },
+    {
+      "name": "致爱美学",
+      "file": "致爱美学01融合i27.bdi",
+      "thumb": "致爱美学01融合i27.bdi_py_26_light_thumb.png",
+      "full": "致爱美学01融合i27.bdi_py_26_light_thumb.png",
+      "file_id": "asset_f2268ad296dc441e83e777c163c7251e"
     }
   ]
 }
