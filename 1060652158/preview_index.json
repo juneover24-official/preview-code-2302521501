@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-23T16:23:16+00:00",
+  "updated_at": "2026-12-23T16:23:22+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -79,6 +79,13 @@
       "thumb": "极简蓝.bdi_py_26_light_thumb.png",
       "full": "极简蓝.bdi_py_26_light_thumb.png",
       "file_id": "asset_6f5223327d04493eace9661824757e1f"
+    },
+    {
+      "name": "极简系",
+      "file": "极简粉.bdi",
+      "thumb": "极简粉.bdi_py_26_light_thumb.png",
+      "full": "极简粉.bdi_py_26_light_thumb.png",
+      "file_id": "asset_88b837aee543452eadcf93bdca2cc640"
     }
   ]
 }
