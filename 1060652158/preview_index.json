@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-25T11:42:43+00:00",
+  "updated_at": "2026-12-25T11:43:49+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -219,6 +219,13 @@
       "thumb": "那时雨.bds_py_26_light_thumb.png",
       "full": "那时雨.bds_py_26_light_thumb.png",
       "file_id": "52774096"
+    },
+    {
+      "name": "那时雨",
+      "file": "那时雨.bdi",
+      "thumb": "那时雨.bdi_py_26_light_thumb.png",
+      "full": "那时雨.bdi_py_26_light_thumb.png",
+      "file_id": "asset_d8aed1d2b5194922a65522c00a4d1d2c"
     }
   ]
 }
