@@ -1,7 +1,7 @@
 {
   "qq_number": "2302521501",
   "group_number": "1060652158",
-  "updated_at": "2026-12-25T05:47:01+00:00",
+  "updated_at": "2026-12-25T11:42:43+00:00",
   "skins": [
     {
       "name": "极简系",
@@ -212,6 +212,13 @@
       "thumb": "星星怎么会有烦恼呢.bdi_py_26_light_thumb.png",
       "full": "星星怎么会有烦恼呢.bdi_py_26_light_thumb.png",
       "file_id": "asset_54c6e7187f4e489c9cf7ded7a7da3e47"
+    },
+    {
+      "name": "那时雨",
+      "file": "那时雨.bds",
+      "thumb": "那时雨.bds_py_26_light_thumb.png",
+      "full": "那时雨.bds_py_26_light_thumb.png",
+      "file_id": "52774096"
     }
   ]
 }
